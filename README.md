@@ -277,3 +277,13 @@ QUENNE
 Quantum-Enhanced Neuromorphic Network for Excellence in Medicine
 
 Advancing medicine through disciplined intelligence, not hype.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. EXECUTIVE SUMMARY`
+2. `2. TECHNICAL SPECIFICATION`
+3. `3. TECHNICAL IMPLEMENTATION`
+4. `4. WHITEPAPER`
+5. `5. COMPLETE PROJECT PACKAGE`
